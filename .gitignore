@@ -1,0 +1,10 @@
+# 1. Ignore everything
+*
+
+# 2. Un-ignore the specific folder itself
+# (This is crucial so Git can actually look inside it)
+!Testing/
+#  Un-ignore desired files
+!Testing/**
+!.gitignore
+README.me

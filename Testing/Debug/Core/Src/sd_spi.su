@@ -1,0 +1,14 @@
+../Core/Src/sd_spi.c:44:6:HAL_SPI_TxCpltCallback	16	static
+../Core/Src/sd_spi.c:54:6:HAL_SPI_TxRxCpltCallback	16	static
+../Core/Src/sd_spi.c:59:13:SD_TransmitByte	16	static
+../Core/Src/sd_spi.c:63:16:SD_ReceiveByte	24	static
+../Core/Src/sd_spi.c:69:13:SD_TransmitBuffer	16	static
+../Core/Src/sd_spi.c:79:13:SD_ReceiveBuffer	24	static
+../Core/Src/sd_spi.c:93:18:SD_WaitReady	16	static
+../Core/Src/sd_spi.c:103:16:SD_SendCommand	24	static
+../Core/Src/sd_spi.c:122:9:sd_is_sdhc	4	static
+../Core/Src/sd_spi.c:127:11:SD_SPI_Init	32	static
+../Core/Src/sd_spi.c:181:11:SD_ReadBlocks	32	static
+../Core/Src/sd_spi.c:214:11:SD_ReadMultiBlocks	32	static
+../Core/Src/sd_spi.c:252:11:SD_WriteBlocks	32	static
+../Core/Src/sd_spi.c:284:11:SD_WriteMultiBlocks	32	static

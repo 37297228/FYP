@@ -1,0 +1,17 @@
+../Core/Src/ILI9341_STM32_Driver.c:6:13:ILI9341_SPI_Tx	16	static
+../Core/Src/ILI9341_STM32_Driver.c:13:13:ILI9341_SPI_TxBuffer	16	static
+../Core/Src/ILI9341_STM32_Driver.c:20:6:ILI9341_WriteCommand	16	static
+../Core/Src/ILI9341_STM32_Driver.c:28:6:ILI9341_WriteData	16	static
+../Core/Src/ILI9341_STM32_Driver.c:36:6:ILI9341_WriteBuffer	16	static
+../Core/Src/ILI9341_STM32_Driver.c:44:6:ILI9341_SetAddress	32	static
+../Core/Src/ILI9341_STM32_Driver.c:66:6:ILI9341_Reset	8	static
+../Core/Src/ILI9341_STM32_Driver.c:76:6:ILI9341_Enable	8	static
+../Core/Src/ILI9341_STM32_Driver.c:81:6:ILI9341_Init	8	static
+../Core/Src/ILI9341_STM32_Driver.c:217:6:ILI9341_SetRotation	16	static
+../Core/Src/ILI9341_STM32_Driver.c:249:6:ILI9341_DrawColor	24	static
+../Core/Src/ILI9341_STM32_Driver.c:255:6:ILI9341_DrawColorBurst	80	dynamic
+../Core/Src/ILI9341_STM32_Driver.c:296:6:ILI9341_FillScreen	16	static
+../Core/Src/ILI9341_STM32_Driver.c:302:6:ILI9341_DrawPixel	32	static
+../Core/Src/ILI9341_STM32_Driver.c:320:6:ILI9341_DrawRectangle	24	static
+../Core/Src/ILI9341_STM32_Driver.c:338:6:ILI9341_DrawHLine	24	static
+../Core/Src/ILI9341_STM32_Driver.c:351:6:ILI9341_DrawVLine	24	static
